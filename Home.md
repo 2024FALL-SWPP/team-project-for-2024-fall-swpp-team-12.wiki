@@ -1,1 +1,6 @@
-Welcome to the team-project-for-2024-fall-swpp-team-12 wiki!
+팀원:
+김규빈
+박채현
+쉬슈잔
+이승현
+최성환
