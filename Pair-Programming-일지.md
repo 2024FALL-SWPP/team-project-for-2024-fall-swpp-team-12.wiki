@@ -9,5 +9,5 @@ Tile Mapping: 각자 Tilemap의 기본 사용법과 맵 구성 방법을 연구�
 
 State Machine: State Machine을 통해 캐릭터의 다양한 상태를 구현할 수 있는 방법을 조사하고, 필요한 스크립트 구조를 설계했습니다.
 
-![IMG_8624](https://github.com/user-attachments/assets/161866f0-e7de-48f5-bcf0-bcc80732a38d)
+<img src="https://github.com/user-attachments/assets/161866f0-e7de-48f5-bcf0-bcc80732a38d" alt="IMG_8624" width="400"/>
 
