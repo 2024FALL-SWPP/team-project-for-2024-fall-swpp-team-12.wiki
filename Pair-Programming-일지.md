@@ -29,6 +29,19 @@ PP 세션 후 정리:
 
 
 
-## 11/11 19:30-22:00 강의실
+## 11/18 19:30-22:00 강의실
+
+Driver: 박채현, Navigator: 김규빈
+
+- 도입되어 있는 디자인 패턴과, 리팩토링을 통해 도입해야할 디자인 패턴을 파악
+- TurnManager에서 'turn' 전역변수로 List의 Index를 접근하는 대신 Iterator를 도입하기로 결정
+  - PP 세션 동안 리팩토링 시작
+
+- Behavioural Pattern
+Iterator - 경로 및 상태, 커맨드 등을 저장하는 모든 리스트를 Iterator를 이용해 관리함. (hasNext, hasPrevious 등으로 조건 확인) -> 기존에 인덱스 접근을 위해 유지했었던 int 타입 변수 turn을 삭제함.
+
+![IMG_8841](https://github.com/user-attachments/assets/541b16ed-b5d4-4f00-81a3-9ccbfd99f7c5)
+
+
 
 
