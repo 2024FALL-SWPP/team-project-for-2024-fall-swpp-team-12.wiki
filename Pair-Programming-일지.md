@@ -8,7 +8,8 @@ PP 세션 후 정리:
 - Tile Mapping: 각자 Tilemap의 기본 사용법과 맵 구성 방법을 연구하고, 프로젝트에 맞는 최적화 방안을 검토했습니다.
 - State Machine: State Machine을 통해 캐릭터의 다양한 상태를 구현할 수 있는 방법을 조사하고, 필요한 스크립트 구조를 설계했습니다.
 
-<img src="https://github.com/user-attachments/assets/161866f0-e7de-48f5-bcf0-bcc80732a38d" alt="IMG_8624" width="400"/>
+
+![](https://github.com/user-attachments/assets/161866f0-e7de-48f5-bcf0-bcc80732a38d)
 
 ## 11/11 19:00-22:30 강의실
 
@@ -24,7 +25,10 @@ PP 세션 후 정리:
 - 플레이어가 박스 위에 올라타 같이 움직이는 구현 방식 수정 (Parent-Child → RayCastHit)
 
 
-<img src="https://github.com/user-attachments/assets/a9e4f348-ced6-464e-8a4a-559877d0b5a7" width="400">
+![](https://github.com/user-attachments/assets/a9e4f348-ced6-464e-8a4a-559877d0b5a7)
 
+
+
+## 11/11 19:30-22:00 강의실
 
 
