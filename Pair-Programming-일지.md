@@ -43,5 +43,18 @@ Iterator - 경로 및 상태, 커맨드 등을 저장하는 모든 리스트를 
 ![IMG_8841](https://github.com/user-attachments/assets/541b16ed-b5d4-4f00-81a3-9ccbfd99f7c5)
 
 
+## 11/28 15:00-17:00 Zoom
+
+Driver: 최성환, Navigator: 박채현
+
+- 레이저를 활용한 레벨 구상
+  - Unity에서 scene을 새로 만들어 작업
+    - 작업 중 Button의 turn count가 제대로 작동 안 하는 버그 발견하여 해결
+  - 레벨은 레이저로 막혀있는 구역들로 나누어져 있고, 각 구역에서 미니 퍼즐을 해결해야 다음 구역으로 이동할 수 있는 방식
+    - 첫번째 퍼즐은 분신이 알맞은 타이밍에 버튼을 누르도록 하여 레이저를 막는 블록을 생성시키고, 그 블록 뒤로 본체가 이동해야 하는 컨셉
+
+![image](https://github.com/user-attachments/assets/1e0ab3d5-8e2d-4bb3-949e-37e775e6abf1)
+ 
+
 
 
