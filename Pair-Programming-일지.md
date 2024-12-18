@@ -56,5 +56,13 @@ Driver: 최성환, Navigator: 박채현
 ![image](https://github.com/user-attachments/assets/1e0ab3d5-8e2d-4bb3-949e-37e775e6abf1)
  
 
+## 12/17 19:00-21:00 서울대입구 할리스
+
+Driver: 김규빈, Navigator: 박채현
+
+- 효과음 재생하는 기능 (F-016) 구현
+
+![IMG_9183](https://github.com/user-attachments/assets/30114ba7-07ea-4bab-9eeb-77dae4ea0e5e)
+
 
 
